@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+h1{
+    text-align: center;
+    padding: 2px;
+    font-size: 25px;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    color: rgb(153, 108, 179)
+}
+
+h2{
+    font-size:15px;
+    font-weight: 500;
+    color: rgb(153, 108, 179)
+}
+
+p{
+    margin-left: 1px;
+     color: rgb(125, 52, 167);
+     font-size:11px;
+}

@@ -1,15 +1,13 @@
-import UseStat from "./UseState";
+import { Link } from "react-router";
 export default function Home() {
   let state = [
     "useState",
-    "use",
-    "uses",
-    "use",
-    "use",
-    "use",
-    "use",
-    "use",
-    "use",
+    "useEffect",
+    "useRef",
+    "useContext",
+    "usereducer",
+    "useMemo",
+    "useCallback",
   ];
 
   return (
@@ -25,17 +23,17 @@ export default function Home() {
           })}
         </div>
       </div>
-      <UseStat />
     </>
   );
 }
 
 function Card({ data }) {
   return (
-    <div className="bg-red-300 size-30 rounded-full grid place-items-center hover:animate-bounce shadow-lg shadow-black active:shadow-inner ">
+    <Link to={`${data}`}
+    className="bg-red-300 size-30 rounded-full grid place-items-center hover:animate-bounce shadow-lg shadow-black active:shadow-inner ">
       <h2 className="p-1.5 text-white bg-black no-underline! rounded-lg">
         {data}
       </h2>
-    </div>
+    </Link>
   );
 }

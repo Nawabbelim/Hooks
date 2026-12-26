@@ -23,8 +23,13 @@ export default function Header() {
         <NavLink to="/usestate">
           <li>useState</li>
         </NavLink>
+        <NavLink to="/useeffect">
+          <li>useEffect</li>
+        </NavLink>
+        <NavLink to="/usecontext">
+          <li>useContext</li>
+        </NavLink>
 
-        <li>useEffect</li>
         <li>useRef</li>
         <li>useMemo</li>
       </ul>

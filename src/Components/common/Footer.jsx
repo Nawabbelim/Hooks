@@ -1,3 +1,5 @@
+import { NavLink } from "react-router";
+
 export default function Footer() {
   return (
     <div className="md:h-[20vh] h-[15vh] bg-amber-100 p-1">
@@ -28,6 +30,21 @@ export default function Footer() {
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores
             debitis laboriosam
           </p>
+        </div>
+        <div className="flex-1">
+          <h1 className="md:p-1 font-bold md:text-lg! text-base! text-center">
+            Learn More Extra
+          </h1>
+          <p className="wrap-normal md:line-clamp-3 md:text-xs! text-[9px]! text-center">
+            Extra Concepts:
+          </p>
+          <ul className="text-blue-600 grid grid-cols-2  justify-center text-sm list-disc list-insid ">
+            <NavLink to="/deployment">
+              <li>Deployment</li>
+            </NavLink>
+            <li>More</li>
+            <li>Props</li>
+          </ul>
         </div>
       </div>
       <p className="text-center text-[10px]! pt-1">

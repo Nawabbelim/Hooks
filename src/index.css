@@ -11,6 +11,8 @@ h1 {
 }
 
 h2 {
+  margin-top: 10px;
+  margin-left: 2px;
   font-size: 15px;
   font-weight: 500;
   color: rgb(153, 108, 179);
@@ -20,8 +22,5 @@ p {
   margin-left: 1px;
   color: rgb(125, 52, 167);
   font-size: 11px;
-}
-ul.li {
-  list-style-type: "👉";
 }
 

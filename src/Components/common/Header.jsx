@@ -18,19 +18,25 @@ export default function Header() {
       </button>
       <ul className="md:flex hidden flex-row gap-10">
         <NavLink to="/">
-          <li>Home</li>
+          <li className="hover:font-bold active:text-blue-500 active:scale-91 active:translate-y-0.5">Home</li>
+           <div className="bg-black h-1 w-10 blur-sm"></div>
         </NavLink>
+        
         <NavLink to="/usestate">
-          <li>useState</li>
+          <li className="hover:font-bold active:text-blue-500 active:scale-91 active:translate-y-0.5">useState</li>
+           <div className="bg-black h-1 w-15 blur-sm"></div>
         </NavLink>
         <NavLink to="/useeffect">
-          <li>useEffect</li>
+          <li className="hover:font-bold active:text-blue-500 active:scale-91 active:translate-y-0.5">useEffect</li>
+           <div className="bg-black h-1 w-15 blur-sm"></div>
         </NavLink>
         <NavLink to="/usecontext">
-          <li>useContext</li>
+          <li className="hover:font-bold active:text-blue-500 active:scale-91 active:translate-y-0.5">useContext</li>
+           <div className="bg-black h-1 w-18 blur-sm"></div>
         </NavLink>
 
         <li>useRef</li>
+        
         <li>useMemo</li>
       </ul>
       <div className="md:hidden">{<IoMenu />}</div>

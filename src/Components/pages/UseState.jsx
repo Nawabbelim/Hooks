@@ -41,7 +41,7 @@ export default function UseState() {
         </li>
       </ul>
 
-      <h3>Syntex:</h3>
+      <h3 className="text-pink-500 font-bold">Syntex:</h3>
       <span className="bg-black p-1 text-green-500 ml-5">
         const[state,setstate] = useStae(initValue)
       </span>

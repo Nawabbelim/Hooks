@@ -26,7 +26,7 @@ export default function UseEffect() {
           </p>
         </li>
       </ul>
-      <h3>Syntex:</h3>
+      <h3 className="text-pink-500 font-bold">Syntex:</h3>
       <div className="w-70 whitespace-pre-line bg-black p-1 ml-5 text-green-500">
         {`useEffect(()={   
             //   call function Here

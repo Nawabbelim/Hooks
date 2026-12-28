@@ -204,7 +204,7 @@ export default function Deployment() {
           </li>
         </ul>
       </section>
-      <section>
+      <section className="mt-3 mb-5">
         <h2>Method-3: GithubActions Automation tool in Github</h2>
         <p>
           Workflow: Set of intructions that tells github hub what to do & when

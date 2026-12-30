@@ -6,6 +6,7 @@ import ErrorPage from "./Components/pages/ErrorPage";
 import UseContext from "./Components/pages/ContextApi";
 import UseEffect from "./Components/pages/UseEffect";
 import Deployment from "./Components/pages/Deployment";
+import Useref from "./Components/pages/Useref";
 
 export default function App() {
   return (
@@ -15,7 +16,8 @@ export default function App() {
         <Route path="/usestate" element={<UseState />} />
         <Route path="/usecontext" element={<UseContext />} />
         <Route path="/useeffect" element={<UseEffect />} />
-         <Route path="/deployment" element={<Deployment />} />
+        <Route path="/useref" element={<Useref />} />
+        <Route path="/deployment" element={<Deployment />} />
       </Route>
 
       <Route path="*" element={<ErrorPage />} />

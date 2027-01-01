@@ -17,7 +17,7 @@ export default function Home() {
         <p className="text-center">
           Hooks are special fun let use components react features.
         </p>
-        <div className="grid grid-cols-5 gap-5 m-5 place-items-center">
+        <div className="grid md:grid-cols-5 grid-cols-3 gap-5 m-5 place-items-center">
           {state.map((data, key) => {
             return <Card data={data} key={key} />;
           })}
@@ -31,9 +31,9 @@ function Card({ data }) {
   return (
     <Link
       to={`${data}`}
-      className="bg-red-300 size-30 rounded-full grid place-items-center hover:animate-bounce shadow-lg shadow-black active:shadow-inner "
+      className="bg-red-300 md:size-30 size-24 rounded-full grid place-items-center hover:animate-bounce shadow-lg shadow-black active:shadow-inner "
     >
-      <h2 className="p-1.5 text-white bg-black no-underline! rounded-lg">
+      <h2 className="md:p-1.5 p-0.5 md:text-[25px] text-[15px]! text-xs text-white bg-black no-underline! rounded-lg shadow-sm shadow-white">
         {data}
       </h2>
     </Link>

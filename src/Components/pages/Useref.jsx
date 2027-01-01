@@ -1,6 +1,13 @@
+import { useRef } from "react";
+import { useState } from "react";
 export default function Useref() {
   console.log("Hello");
-
+  let [count, setcount] = useState(0);
+  let num = useRef(1);
+  let Headingrefrance = useRef(null);
+  const changeValue = () => {
+    Headingrefrance.current.innerText = `Value Changed, ${num.current++} times`;
+  };
   return (
     <div className="pl-1">
       <h1>UseRef</h1>
@@ -99,9 +106,108 @@ export default function Useref() {
       </section>
 
       <section>
-        <h2>Ex:</h2>
+        <h2>Ex-1 for DOM:</h2>
+        <p>We will change Value below title using useRef by DOM manipulation</p>
+        <h1
+          className="mt-5 bg-pink-500 text-white! p-2  md:mx-50 rounded-lg"
+          ref={Headingrefrance}
+        >
+          Old Value
+        </h1>
+        <button
+          onClick={changeValue}
+          className="block w-30 mx-auto m-5 bg-blue-500 text-white p-2 rounded-lg hover:bg-blue-600"
+        >
+          Change Value
+        </button>
+        <p className="md:text-center">
+          From this Value will change, But component{" "}
+          <strong> will not re-render </strong>, bcz we used useRef. Check
+          console we print Hello in console, it will not print again & again,
+          bcz component is not re-rendering.
+        </p>
 
-        <h1>Baaki che fckri Niyudi dont say where example.</h1>
+        <button
+          className="block w-50 mx-auto m-5 bg-red-400 text-white p-2 rounded-lg hover:bg-red-500"
+          onClick={() => setcount(count + 1)}
+        >
+          {`Click to change state ${count}`}
+        </button>
+        <p className="md:text-center">
+          From this Value will change and Also component{" "}
+          <strong> will re-render </strong>, bcz we used useState. Check console
+          it will print again & again, bcz component is re-rendering on Each
+          click.
+        </p>
+      </section>
+      <section>
+        <h2>Ex-2 for Silently store values:</h2>
+        <h2>In Current Code,</h2>
+        <div className="bg-purple-100 md:p-10 p-3 md:m-5 m-1 rounded-lg flex md:flex-row flex-col justify-center gap-5 ">
+          {" "}
+          <ul className="bg-purple-200 rounded-lg hover:rotate-5 list-decimal list-inside text-purple-700 text-sm p-1 flex flex-col gap-2">
+            When the component first loads:
+            <li className="pl-5 text-xs!">React executes your component.</li>
+            <li className="pl-5 text-xs!">
+              console.log("Hello") prints Hello.
+            </li>
+            <li className="pl-5 text-xs!">num is created with value 1.</li>
+            <li className="pl-5 text-xs!">
+              useRef gets a reference to your heading.
+            </li>
+            <li className="pl-5 text-xs!">React displays your UI.</li>
+          </ul>
+          <ul className="bg-purple-200 rounded-lg hover:rotate-5 list-decimal list-inside text-purple-700 text-sm p-1 space-y-2 ">
+            {" "}
+            When you click the{" "}
+            <strong className="bg-blue-500 text-white p-1 rounded-lg">
+              "Change Value"
+            </strong>{" "}
+            button:
+            <li className="pl-5 text-xs!">
+              JavaScript changes the heading directly.
+            </li>
+            <li className="pl-5 text-xs!">num increases.</li>
+            <li className="pl-5 text-xs!">
+              React doesn't receive any instruction to render again.
+            </li>
+            <li className="pl-5 text-xs!">
+              Therefore, console.log("Hello") doesn't execute again.
+            </li>
+          </ul>
+          <ul className="bg-purple-200 rounded-lg hover:rotate-5 list-decimal list-inside text-purple-700 text-sm p-1 space-y-2">
+            {" "}
+            When you click the
+            <strong className="bg-red-500 text-white p-1 rounded-lg">
+              "Change State"
+            </strong>{" "}
+            button:
+            <li className="pl-5 text-xs!">
+              setcount() tells React to update state.
+            </li>
+            <li className="pl-5 text-xs!">
+              React executes the entire component again.
+            </li>
+            <li className="pl-5 text-xs!">
+              console.log("Hello") executes again.
+            </li>
+            <li className="pl-5 text-xs!">
+              Therefore, As num is a normal Variable we declared as 1 initially{" "}
+              <br /> it will set as 1. to prevent this useRef hook for num.
+            </li>
+          </ul>
+        </div>
+        <p className="mt-5">
+          {" "}
+          To solve this in-place of normal variable "num"{" "}
+          <span className="bg-black text-green-400 ">let num = 1; </span>, Use
+          useRef hook{" "}
+          <span className="bg-black text-green-400 ">let num = useRef(1);</span>{" "}
+          & num++ replace with{" "}
+          <span className="bg-black text-green-400 ">num.current++;</span>{" "}
+          <br /> Now problem solved, bcz useRef hook will remember value
+          silently without re-rendering component.
+        </p>
       </section>
     </div>
   );

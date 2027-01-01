@@ -35,7 +35,7 @@ export default function Header() {
            <div className="bg-black h-1 w-18 blur-sm"></div>
         </NavLink>
 
-        <NavLink to="/useref">
+        <NavLink to="/useRef">
           <li className="hover:font-bold active:text-blue-500 active:scale-91 active:translate-y-0.5">useRef</li>
            <div className="bg-black h-1 w-18 blur-sm"></div>
         </NavLink>
